@@ -105,5 +105,5 @@ if ($ForceResetFirst) {
   $pyArgs += '--force-reset-first'
 }
 
-Write-Host "启动《Muv-Luv 少女庭园》自动化刷初始（参数由 reroll-config.json 与启动参数共同决定）..." -ForegroundColor Cyan
+Write-Host "Starting Muv-Luv Girls Garden automated reroll (reroll-config.json + CLI overrides)..." -ForegroundColor Cyan
 & python @pyArgs
