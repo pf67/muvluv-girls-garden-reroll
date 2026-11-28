@@ -1,0 +1,33 @@
+{
+  "game": {
+    "exePath": "D:\\软件\\游戏相关\\1124_0_1_MuvLuvGirlsGardenX\\muv_luv_girlsgardenx_cl.exe"
+  },
+  "ocr": {
+    "baseUrl": "http://127.0.0.1:18082"
+  },
+  "vlm": {
+    "baseUrl": "http://127.0.0.1:18080/v1",
+    "model": "local",
+    "apiKey": ""
+  },
+  "birthday": {
+    "month": 6,
+    "day": 7
+  },
+  "gacha": {
+    "requiredTargetCount": 2,
+    "targetCharacters": [
+      "尤莉亚·巴恩斯",
+      "榊野希罗",
+      "多萝西娅·柯克兰",
+      "埃维·莱纳哈特",
+      "蕾拉·詹金斯",
+      "菲·德雷泽",
+      "莉迪亚·埃尔德里奇"
+    ]
+  },
+  "runner": {
+    "maxRounds": 50,
+    "idleGuardMs": 1800
+  }
+}

@@ -1,0 +1,14 @@
+backups/
+runs/
+probe/
+ipc/
+**/__pycache__/
+captcha_lab/shots/
+native/wgc-capture/helper-rs/target/
+*.pyc
+*.reg
+*.db
+*.png
+*.jpg
+*.jpeg
+
